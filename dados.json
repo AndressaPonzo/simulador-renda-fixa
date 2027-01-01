@@ -78,7 +78,9 @@
       "realizada": false
     }
   ],
-  "atualizadoEm": "31/12/2026 às 22:44h (horário de Brasília)",
-  "atualizadoEmISO": "2027-01-01T01:44:50Z",
-  "erros": []
+  "atualizadoEm": "01/01/2027 às 14:07h (horário de Brasília)",
+  "atualizadoEmISO": "2027-01-01T17:07:53Z",
+  "erros": [
+    "selic: [Errno 2] No such file or directory: 'selic_raw.json'"
+  ]
 }
